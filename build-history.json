@@ -1,6 +1,6 @@
 {
   "description": "SQLite3 build history - tracks versions that have been successfully built",
-  "last_updated": "2026-07-25T02:15:25Z",
+  "last_updated": "2026-10-10T04:07:18Z",
   "built_versions": [
     {
       "version": "3.50.4",
@@ -77,6 +77,13 @@
       "url": "https://sqlite.org/2026/sqlite-amalgamation-3530400.zip",
       "hash": "628a44cfe82c66aed1ccbbe85a562d2e33ebe64b3288981ed76285612227934e",
       "build_date": "2026-07-25T02:15:25Z",
+      "build_status": "success"
+    },
+    {
+      "version": "3.54.0",
+      "url": "https://sqlite.org/2026/sqlite-amalgamation-3540000.zip",
+      "hash": "7b670a62fdfbd672b75fef004cb703c8a3e87d3a5cc7d675b4a08337004a2d93",
+      "build_date": "2026-10-10T04:07:18Z",
       "build_status": "success"
     }
   ]
